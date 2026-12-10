@@ -6,7 +6,7 @@
 
 <p>A graphics engine for Grand Theft Auto: San Andreas.</p>
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
 <a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
@@ -15,7 +15,7 @@
 
 </div>
 
-<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=25C5CF" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=25C5CF" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
+<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=149DB5" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=149DB5" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
 
 <p align="center"><a href="#download">Download</a> · <a href="#graphics-and-technologies">Features</a> · <a href="#gallery">Gallery</a> · <a href="#community">Community</a></p>
 
@@ -28,15 +28,15 @@ The project brings modern graphics technologies to San Andreas, including Ray Tr
 ## Download
 
 <p align="center">
-<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Download_on_GitHub-25C5CF?style=for-the-badge&logo=github&logoColor=101820" alt="GitHub Releases"></a>
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Official_website-25C5CF?style=for-the-badge&logo=googlechrome&logoColor=101820" alt="Official website"></a>
+<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Download_on_GitHub-149DB5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Official_website-149DB5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website"></a>
 </p>
 
 See the release notes for installation and requirements. Enlight is distributed as binaries; its source code is not published.
 
 ## Graphics and technologies
 
-Enlight combines rasterization and ray tracing, with different rendering options for lighting, shadows and reflections.
+Enlight combines rasterization and ray tracing.
 
 ### Lighting and shadows
 
@@ -47,13 +47,13 @@ Enlight combines rasterization and ray tracing, with different rendering options
 
 ### Reflections and water
 
-Vehicle and water reflections can use screen-space reflections (SSR) or hardware ray tracing (DXR). Dynamic cubemaps capture the surrounding scene for environment reflections.
+Screen-space reflections (SSR), ray-traced reflections (DXR) and dynamic cubemaps for vehicles and water.
 
 ### Atmosphere and weather
 
 - Volumetric clouds with sunlight scattering, cloud shadows and wind-driven movement.
 - Volumetric fog, atmospheric haze and sun shafts.
-- Weather profiles ranging from clear skies to rain and storms.
+- Weather ranging from clear skies to rain and thunderstorms.
 
 ### Image reconstruction and frame generation
 
@@ -80,7 +80,7 @@ Screenshots coming soon.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Official website</sub></td>
+<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Official website</sub></td>
 <td width="50%" valign="top"><a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a><br><br><a href="https://discord.gg/BjYYfeYXV"><b>Join Discord</b></a><br><sub>Community & feedback</sub></td>
 </tr>
 <tr>
