@@ -32,30 +32,40 @@ The project brings modern graphics technologies to San Andreas, including Ray Tr
 <a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Official_website-25C5CF?style=for-the-badge&logo=googlechrome&logoColor=101820" alt="Official website"></a>
 </p>
 
-Choose GitHub Releases or visit the official website to get Enlight. This repository contains binary releases only. Installation instructions, supported game versions and system requirements are provided in the release notes. Source code is not distributed here.
+See the release notes for installation and requirements. Enlight is distributed as binaries; its source code is not published.
 
 ## Graphics and technologies
 
-### Lighting and reflections
+Enlight combines rasterization and ray tracing, with different rendering options for lighting, shadows and reflections.
 
-- **Ray Tracing** — ray-traced shadows, reflections and ambient occlusion.
-- **Path Tracing** — light transport through the scene, including indirect illumination.
+### Lighting and shadows
+
+- **Global Illumination (GI)** — indirect lighting using light probes or ray tracing.
+- **Path Tracing** — hybrid and full modes for simulating light transport and multiple light bounces.
+- **Shadows** — cascaded shadow maps (CSM) and ray-traced shadows from the sun and local light sources.
+- **Ambient Occlusion** — RTAO and a screen-space alternative (SSAO) for contact shading.
+
+### Reflections and water
+
+Vehicle and water reflections can use screen-space reflections (SSR) or hardware ray tracing (DXR). Dynamic cubemaps capture the surrounding scene for environment reflections.
 
 ### Atmosphere and weather
 
-Rendering of clouds, fog, atmospheric haze, rain and wind.
+- Volumetric clouds with sunlight scattering, cloud shadows and wind-driven movement.
+- Volumetric fog, atmospheric haze and sun shafts.
+- Weather profiles ranging from clear skies to rain and storms.
 
 ### Image reconstruction and frame generation
 
-- **NVIDIA DLSS** — Super Resolution & Frame Generation.
-- **AMD FidelityFX Super Resolution (FSR)** — Super Resolution & Frame Generation.
+- **NVIDIA DLSS** — Super Resolution, Frame Generation, DLAA.
+- **AMD FSR** — FSR 3.1 and FSR 1.0 upscaling, with FSR Frame Generation available separately.
 
 ### Rendering API
 
-Enlight currently uses DirectX 12 and DirectX Raytracing (DXR). The engine renders the game world in its own window, in a separate 64-bit process.
+The current rendering API is DirectX 12 with DXR. Enlight renders the game world in its own window, in a separate 64-bit process.
 
 > [!NOTE]
-> Available technologies depend on the Enlight release and GPU.
+> Feature availability depends on the release and GPU.
 
 ## Gallery
 
