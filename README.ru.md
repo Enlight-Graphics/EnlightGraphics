@@ -6,7 +6,7 @@
 
 <p>Графический движок для Grand Theft Auto: San Andreas.</p>
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
 <a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
@@ -15,7 +15,7 @@
 
 </div>
 
-<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=25C5CF" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=25C5CF" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
+<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=149DB5" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=149DB5" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
 
 <p align="center"><a href="#скачать">Скачать</a> · <a href="#графика-и-технологии">Возможности</a> · <a href="#галерея">Галерея</a> · <a href="#сообщество">Сообщество</a></p>
 
@@ -28,15 +28,15 @@ Enlight привносит в San Andreas новую систему рендер
 ## Скачать
 
 <p align="center">
-<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Скачать_на_GitHub-25C5CF?style=for-the-badge&logo=github&logoColor=101820" alt="GitHub Releases"></a>
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Официальный_сайт-25C5CF?style=for-the-badge&logo=googlechrome&logoColor=101820" alt="Official website"></a>
+<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Скачать_на_GitHub-149DB5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Официальный_сайт-149DB5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website"></a>
 </p>
 
 Инструкции по установке и системные требования — в описании релизов. Enlight распространяется в виде готовых сборок; исходный код не публикуется.
 
 ## Графика и технологии
 
-Enlight сочетает растеризацию и трассировку лучей, предлагая разные способы рендеринга освещения, теней и отражений.
+Enlight сочетает растеризацию и трассировку лучей.
 
 ### Освещение и тени
 
@@ -47,13 +47,13 @@ Enlight сочетает растеризацию и трассировку лу
 
 ### Отражения и вода
 
-Для отражений на автомобилях и воде предусмотрены Screen Space Reflections (SSR) и аппаратная трассировка лучей (DXR). Динамические кубические карты захватывают окружающую сцену для отражений окружения.
+Отражения на автомобилях и воде: Screen Space Reflections (SSR), трассировка лучей (DXR) и динамические кубические карты.
 
 ### Атмосфера и погода
 
 - Объёмные облака с рассеянием солнечного света, облачными тенями и движением под действием ветра.
 - Объёмный туман, атмосферная дымка и световые лучи солнца.
-- Погодные профили от ясного неба до дождя и грозы.
+- Погода от ясного неба до дождей и гроз.
 
 ### Реконструкция изображения и генерация кадров
 
@@ -80,7 +80,7 @@ Enlight сочетает растеризацию и трассировку лу
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Официальный сайт</sub></td>
+<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Официальный сайт</sub></td>
 <td width="50%" valign="top"><a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a><br><br><a href="https://discord.gg/BjYYfeYXV"><b>Присоединиться</b></a><br><sub>Общение и обратная связь</sub></td>
 </tr>
 <tr>
