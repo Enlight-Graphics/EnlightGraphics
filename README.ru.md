@@ -17,11 +17,22 @@
 
 <p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=25C5CF" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=25C5CF" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
 
+<p align="center"><a href="#скачать">Скачать</a> · <a href="#графика-и-технологии">Возможности</a> · <a href="#галерея">Галерея</a> · <a href="#сообщество">Сообщество</a></p>
+
 ## О проекте
 
 Enlight привносит в San Andreas новую систему рендеринга с переработанным освещением, тенями, отражениями и атмосферными эффектами, значительно расширяя графические возможности игры.
 
 Проект переносит в San Andreas технологии современной игровой графики, включая Ray Tracing, Path Tracing, а также NVIDIA DLSS и AMD FSR с поддержкой реконструкции изображения и генерации кадров.
+
+## Скачать
+
+<p align="center">
+<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Скачать_на_GitHub-25C5CF?style=for-the-badge&logo=github&logoColor=101820" alt="GitHub Releases"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Официальный_сайт-25C5CF?style=for-the-badge&logo=googlechrome&logoColor=101820" alt="Official website"></a>
+</p>
+
+Скачать Enlight можно через GitHub Releases или официальный сайт. В этом репозитории публикуются только готовые сборки. Инструкции по установке, поддерживаемые версии игры и системные требования указаны в описаниях релизов. Исходный код здесь не распространяется.
 
 ## Графика и технологии
 
@@ -32,7 +43,7 @@ Enlight привносит в San Andreas новую систему рендер
 
 ### Атмосфера и погода
 
-Облака, туман, атмосферная дымка, дождь и ветер — часть системы эффектов окружающего мира.
+Рендеринг облаков, тумана, атмосферной дымки, дождя и ветра.
 
 ### Реконструкция изображения и генерация кадров
 
@@ -41,7 +52,7 @@ Enlight привносит в San Andreas новую систему рендер
 
 ### Графический API
 
-На данный момент Enlight использует DirectX 12 и DirectX Raytracing (DXR). Рендеринг выполняется в отдельном 64-битном процессе.
+На данный момент Enlight использует DirectX 12 и DirectX Raytracing (DXR). Движок рендерит игровой мир в собственном окне, в отдельном 64-битном процессе.
 
 > [!NOTE]
 > Доступность технологий зависит от версии Enlight и видеокарты.
@@ -54,12 +65,6 @@ Enlight привносит в San Andreas новую систему рендер
 -->
 
 Скриншоты появятся позднее.
-
-## Скачать
-
-[![Download](https://img.shields.io/badge/Download-Enlight-25C5CF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
-
-В этом репозитории публикуются официальные сборки Enlight. Инструкции по установке, поддерживаемые версии игры и системные требования указаны в описаниях релизов. Исходный код здесь не распространяется.
 
 ## Сообщество
 
