@@ -6,7 +6,7 @@
 
 <p>Графический движок для Grand Theft Auto: San Andreas.</p>
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-168B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
 <a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
@@ -15,7 +15,7 @@
 
 </div>
 
-<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=168B78" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=315BCB" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
+<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=25C5CF" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=25C5CF" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
 
 ## О проекте
 
@@ -23,28 +23,25 @@ Enlight привносит в San Andreas новую систему рендер
 
 Проект переносит в San Andreas технологии современной игровой графики, включая Ray Tracing, Path Tracing, а также NVIDIA DLSS и AMD FSR с поддержкой реконструкции изображения и генерации кадров.
 
-## Возможности
+## Графика и технологии
 
-### Рендеринг и освещение
+### Освещение и отражения
 
-Enlight использует отдельный 64-битный рендерер. На данный момент используется графический API DirectX 12 с DXR для аппаратной трассировки лучей.
+- **Ray Tracing** — трассировка лучей для теней, отражений и фонового затенения.
+- **Path Tracing** — моделирование распространения света в сцене, включая непрямое освещение.
 
-- Ray Tracing / Path Tracing
-- Ray-Traced Ambient Occlusion (RTAO)
-- Тени, отражения и шумоподавление
+### Атмосфера и погода
 
-### Реконструкция изображения
+Облака, туман, атмосферная дымка, дождь и ветер — часть системы эффектов окружающего мира.
 
-| NVIDIA DLSS | AMD FSR |
-| --- | --- |
-| Super Resolution | Super Resolution |
-| Frame Generation | Frame Generation |
+### Реконструкция изображения и генерация кадров
 
-В движке также предусмотрены темпоральное сглаживание и другие методы сглаживания.
+- **NVIDIA DLSS** — Super Resolution & Frame Generation.
+- **AMD FidelityFX Super Resolution (FSR)** — Super Resolution & Frame Generation.
 
-### Атмосфера
+### Графический API
 
-Облака, туман, атмосферная дымка, дождь и ветер, а также настройки освещения и постобработки.
+На данный момент Enlight использует DirectX 12 и DirectX Raytracing (DXR). Рендеринг выполняется в отдельном 64-битном процессе.
 
 > [!NOTE]
 > Доступность технологий зависит от версии Enlight и видеокарты.
@@ -60,15 +57,22 @@ Enlight использует отдельный 64-битный рендерер
 
 ## Скачать
 
-[![Download](https://img.shields.io/badge/Download-Enlight-168B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
+[![Download](https://img.shields.io/badge/Download-Enlight-25C5CF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
 
 В этом репозитории публикуются официальные сборки Enlight. Инструкции по установке, поддерживаемые версии игры и системные требования указаны в описаниях релизов. Исходный код здесь не распространяется.
 
 ## Сообщество
 
-- [enlight.graphics](https://enlight.graphics) — официальный сайт
-- [Discord](https://discord.gg/BjYYfeYXV) — обсуждение и обратная связь
-- [Telegram](https://t.me/enlightgraphics) · [VK](https://vk.ru/enlightgraphics) — новости проекта
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Официальный сайт</sub></td>
+<td width="50%" valign="top"><a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a><br><br><a href="https://discord.gg/BjYYfeYXV"><b>Присоединиться</b></a><br><sub>Общение и обратная связь</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a><br><br><a href="https://t.me/enlightgraphics"><b>@enlightgraphics</b></a><br><sub>Новости и обновления</sub></td>
+<td width="50%" valign="top"><a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a><br><br><a href="https://vk.ru/enlightgraphics"><b>Enlight Graphics</b></a><br><sub>Новости и сообщество</sub></td>
+</tr>
+</table>
 
 ---
 
