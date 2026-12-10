@@ -17,11 +17,22 @@
 
 <p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=25C5CF" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=25C5CF" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
 
+<p align="center"><a href="#download">Download</a> · <a href="#graphics-and-technologies">Features</a> · <a href="#gallery">Gallery</a> · <a href="#community">Community</a></p>
+
 ## Overview
 
 Enlight introduces a new rendering system to San Andreas, with reworked lighting, shadows, reflections and atmospheric effects, significantly expanding the game's graphics capabilities.
 
 The project brings modern graphics technologies to San Andreas, including Ray Tracing, Path Tracing, and NVIDIA DLSS and AMD FSR with support for image reconstruction and frame generation.
+
+## Download
+
+<p align="center">
+<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Download_on_GitHub-25C5CF?style=for-the-badge&logo=github&logoColor=101820" alt="GitHub Releases"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Official_website-25C5CF?style=for-the-badge&logo=googlechrome&logoColor=101820" alt="Official website"></a>
+</p>
+
+Choose GitHub Releases or visit the official website to get Enlight. This repository contains binary releases only. Installation instructions, supported game versions and system requirements are provided in the release notes. Source code is not distributed here.
 
 ## Graphics and technologies
 
@@ -32,7 +43,7 @@ The project brings modern graphics technologies to San Andreas, including Ray Tr
 
 ### Atmosphere and weather
 
-Clouds, fog, atmospheric haze, rain and wind form part of the engine's environmental effects.
+Rendering of clouds, fog, atmospheric haze, rain and wind.
 
 ### Image reconstruction and frame generation
 
@@ -41,7 +52,7 @@ Clouds, fog, atmospheric haze, rain and wind form part of the engine's environme
 
 ### Rendering API
 
-Enlight currently uses DirectX 12 and DirectX Raytracing (DXR). Rendering runs in a separate 64-bit process.
+Enlight currently uses DirectX 12 and DirectX Raytracing (DXR). The engine renders the game world in its own window, in a separate 64-bit process.
 
 > [!NOTE]
 > Available technologies depend on the Enlight release and GPU.
@@ -54,12 +65,6 @@ Enlight currently uses DirectX 12 and DirectX Raytracing (DXR). Rendering runs i
 -->
 
 Screenshots coming soon.
-
-## Download
-
-[![Download](https://img.shields.io/badge/Download-Enlight-25C5CF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
-
-This repository contains official binary releases of Enlight. Installation instructions, supported game versions and system requirements are provided in the release notes. Source code is not distributed here.
 
 ## Community
 
