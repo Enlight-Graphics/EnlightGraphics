@@ -1,38 +1,22 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wordmark-light.svg">
+  <img src="assets/wordmark-light.svg" width="460" alt="Enlight">
+</picture>
 
-<img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="88" alt="Enlight Graphics">
+A graphics engine for Grand Theft Auto: San Andreas.
 
-<h1>Enlight</h1>
+**English** / [Русский](README.ru.md)
 
-<p>A graphics engine for Grand Theft Auto: San Andreas.</p>
+**[Download Enlight](https://github.com/Enlight-Graphics/EnlightGraphics/releases)** &nbsp; / &nbsp; [Official website](https://enlight.graphics)
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram"></a>
-<a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat&logo=vk&logoColor=white" alt="VK"></a>
-
-<p><b>English</b> · <a href="README.ru.md">Русский</a></p>
-
-</div>
-
-<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat&color=149DB5" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat&color=149DB5" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat" alt="Windows"></p>
-
-<p align="center"><a href="#download">Download</a> · <a href="#graphics-and-technologies">Features</a> · <a href="#gallery">Gallery</a> · <a href="#community">Community</a></p>
+<a href="assets/province-day.webp"><img src="assets/province-day.webp" width="100%" alt="Enlight — MTA Province, daylight" /></a>
 
 ## Overview
 
 Enlight introduces a new rendering system to San Andreas, with reworked lighting, shadows, reflections and atmospheric effects, significantly expanding the game's graphics capabilities.
 
 The project brings modern graphics technologies to San Andreas, including Ray Tracing, Path Tracing, and NVIDIA DLSS and AMD FSR with support for image reconstruction and frame generation.
-
-## Download
-
-<p align="center">
-<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Download_on_GitHub-149DB5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Official_website-149DB5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website"></a>
-</p>
-
-See the release notes for installation and requirements. Enlight is distributed as binaries; its source code is not published.
 
 ## Graphics and technologies
 
@@ -67,24 +51,18 @@ The current rendering API is DirectX 12 with DXR. Enlight renders the game world
 > [!NOTE]
 > Feature availability depends on the release and GPU.
 
-## Gallery
+<a href="assets/province-evening.webp"><img src="assets/province-evening.webp" width="100%" alt="Enlight — MTA Province, evening lighting" /></a>
 
+## Releases
 
+Installation instructions, requirements and changes are included in each release. Enlight is distributed as binaries; its source code is not published.
 
-Screenshots coming soon.
+[Download Enlight](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
 
 ## Community
 
-[enlight.graphics](https://enlight.graphics) · [Discord](https://discord.gg/BjYYfeYXV) · [Telegram](https://t.me/enlightgraphics) · [VK](https://vk.ru/enlightgraphics)
-
-## Team
-
-**[Vaemoon](https://github.com/Vaemoon)** — Development  
-[200084084+Vaemoon@users.noreply.github.com](mailto:200084084+Vaemoon@users.noreply.github.com)
-
-**[HqS2](https://github.com/HqS2)** — Development  
-[alexandr.plex@gmail.com](mailto:alexandr.plex@gmail.com)
-
+[Discord](https://discord.gg/BjYYfeYXV) — Community and feedback  
+[Telegram](https://t.me/enlightgraphics) / [VK](https://vk.ru/enlightgraphics) — News and updates
 
 ---
 
