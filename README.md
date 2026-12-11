@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="120" alt="Enlight Graphics">
+<img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="88" alt="Enlight Graphics">
 
 <h1>Enlight</h1>
 
 <p>A graphics engine for Grand Theft Auto: San Andreas.</p>
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-<a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat&logo=vk&logoColor=white" alt="VK"></a>
 
 <p><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
 </div>
 
-<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat-square&color=149DB5" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat-square&color=149DB5" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat-square" alt="Windows"></p>
+<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/v/release/Enlight-Graphics/EnlightGraphics?style=flat&color=149DB5" alt="Release"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/github/downloads/Enlight-Graphics/EnlightGraphics/total?style=flat&color=149DB5" alt="Downloads"></a> <img src="https://img.shields.io/badge/platform-Windows-0078D4?style=flat" alt="Windows"></p>
 
 <p align="center"><a href="#download">Download</a> · <a href="#graphics-and-technologies">Features</a> · <a href="#gallery">Gallery</a> · <a href="#community">Community</a></p>
 
@@ -69,25 +69,22 @@ The current rendering API is DirectX 12 with DXR. Enlight renders the game world
 
 ## Gallery
 
-<!-- Add real screenshots under assets/screenshots/ and uncomment:
-<p align="center"><img src="assets/screenshots/cover.webp" width="100%" alt="Enlight gameplay"></p>
-<table><tr><td><img src="assets/screenshots/lighting.webp" alt="Lighting"></td><td><img src="assets/screenshots/atmosphere.webp" alt="Atmosphere"></td></tr></table>
--->
+
 
 Screenshots coming soon.
 
 ## Community
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Official website</sub></td>
-<td width="50%" valign="top"><a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a><br><br><a href="https://discord.gg/BjYYfeYXV"><b>Join Discord</b></a><br><sub>Community & feedback</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a><br><br><a href="https://t.me/enlightgraphics"><b>@enlightgraphics</b></a><br><sub>News & updates</sub></td>
-<td width="50%" valign="top"><a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a><br><br><a href="https://vk.ru/enlightgraphics"><b>Enlight Graphics</b></a><br><sub>News & community</sub></td>
-</tr>
-</table>
+[enlight.graphics](https://enlight.graphics) · [Discord](https://discord.gg/BjYYfeYXV) · [Telegram](https://t.me/enlightgraphics) · [VK](https://vk.ru/enlightgraphics)
+
+## Team
+
+**[Vaemoon](https://github.com/Vaemoon)** — Development  
+[200084084+Vaemoon@users.noreply.github.com](mailto:200084084+Vaemoon@users.noreply.github.com)
+
+**[HqS2](https://github.com/HqS2)** — Development  
+[alexandr.plex@gmail.com](mailto:alexandr.plex@gmail.com)
+
 
 ---
 
